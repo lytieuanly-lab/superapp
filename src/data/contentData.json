@@ -1,0 +1,543 @@
+{
+  "brand": {
+    "name": "VietinBank",
+    "branchLabel": "Chi nhánh Thái Nguyên · Quầy giao dịch số",
+    "logoUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/Logo%20VietinBank.png",
+    "advisorName": "Trần Hoàng Trung",
+    "advisorRole": "Chuyên viên tư vấn",
+    "advisorPhoneDisplay": "0973.874.232",
+    "advisorPhoneRaw": "0973874232",
+    "callCenterDisplay": "1900 558 868",
+    "callCenterRaw": "1900558868",
+    "tradingHours": {
+      "weekdays": "Thứ 2 – Thứ 6: 07:30–11:30 và 13:00–17:00",
+      "weekend": "Thứ 7 – Chủ nhật: Nghỉ giao dịch"
+    }
+  },
+  "home": {
+    "heroTitle": "Trợ lý Tương tác Khách hàng Tại Quầy",
+    "heroSubtitle": "Tra cứu hướng dẫn VietinBank iPay, tính lãi tiền gửi, xem lịch trả nợ vay, khám phá sản phẩm ưu đãi và thư giãn nhận quà trong lúc chờ giao dịch.",
+    "sectionTitle": "Danh mục tiện ích phục vụ Quý khách",
+    "features": [
+      {
+        "id": "faq",
+        "index": "01",
+        "title": "Giải đáp thắc mắc khách hàng",
+        "shortTitle": "Giải đáp",
+        "description": "Hướng dẫn từng bước quên mật khẩu iPay, đóng thẻ, xác thực CCCD gắn chip và cập nhật sinh trắc học.",
+        "ctaLabel": "Xem hướng dẫn"
+      },
+      {
+        "id": "ipay",
+        "index": "02",
+        "title": "Tải App VietinBank iPay",
+        "shortTitle": "Tải iPay",
+        "description": "Cài đặt ứng dụng ngân hàng số chính thức trên iPhone (App Store) và điện thoại Android (Google Play).",
+        "ctaLabel": "Tải ứng dụng"
+      },
+      {
+        "id": "game",
+        "index": "03",
+        "title": "Thử thách Game",
+        "shortTitle": "Mini Game",
+        "description": "Chờ vui – Chơi hay – Nhận quà liền tay. Vượt qua 20 thử thách để nhận ngay mã voucher 2 lít xăng.",
+        "ctaLabel": "Chơi ngay"
+      },
+      {
+        "id": "deposit",
+        "index": "04",
+        "title": "Tính lãi tiền gửi",
+        "shortTitle": "Tính lãi",
+        "description": "Công cụ ước tính tiền lãi và tổng tiền nhận được cho sản phẩm tiền gửi thông thường trả lãi sau.",
+        "ctaLabel": "Tính lãi ngay"
+      },
+      {
+        "id": "loan",
+        "index": "05",
+        "title": "Lịch trả nợ khoản vay",
+        "shortTitle": "Trả nợ vay",
+        "description": "Tính toán chi tiết số tiền gốc, lãi từng kỳ theo dư nợ giảm dần với chu kỳ và quy tắc làm tròn linh hoạt.",
+        "ctaLabel": "Lập lịch trả nợ"
+      },
+      {
+        "id": "products",
+        "index": "06",
+        "title": "Sản phẩm dịch vụ nổi bật",
+        "shortTitle": "Sản phẩm",
+        "description": "Khám phá các sản phẩm, ưu đãi và tiện ích VietinBank đang được giới thiệu tại chi nhánh.",
+        "ctaLabel": "Xem ngay",
+        "featured": true,
+        "badgeText": "Nổi bật"
+      },
+      {
+        "id": "branches",
+        "index": "07",
+        "title": "Điểm giao dịch",
+        "shortTitle": "Điểm giao dịch",
+        "description": "Danh sách trụ sở và các phòng giao dịch VietinBank Chi nhánh Thái Nguyên kèm chỉ đường Google Maps.",
+        "ctaLabel": "Xem địa điểm"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Giải đáp thắc mắc khách hàng",
+    "promptQuestion": "Anh/chị đang gặp khó khăn với nội dung nào?",
+    "backToListLabel": "Chọn chủ đề khác",
+    "backToMenuLabel": "Quay lại menu chính",
+    "endChatLabel": "Kết thúc cuộc trò chuyện",
+    "endChatMessage": "Cảm ơn Quý khách đã sử dụng dịch vụ của VietinBank. Chúc Quý khách một ngày tốt lành!",
+    "feedbackQuestion": "Quý khách đã thực hiện các bước hướng dẫn trên ổn chưa?",
+    "feedbackOkLabel": "Đã ổn",
+    "feedbackNotOkLabel": "Chưa ổn",
+    "feedbackNotOkMessage": "Cảm ơn Quý khách đã phản hồi. Quý khách có thể liên hệ Chuyên viên tư vấn Trần Hoàng Trung – số điện thoại: 0973.874.232 để hỗ trợ trực tiếp. Em sẽ cố gắng cải thiện để phục vụ Quý khách tốt hơn!",
+    "topics": [
+      {
+        "id": "forgot-password",
+        "title": "Hướng dẫn quên mật khẩu Ipay",
+        "summary": "6 bước lấy lại mật khẩu VietinBank iPay bằng OTP SMS và xác thực khuôn mặt.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=86r0pxPOzbs",
+        "youtubeLabel": "Xem video hướng dẫn trên YouTube",
+        "steps": [
+          {
+            "stepNumber": 1,
+            "title": "Chọn Quên mật khẩu",
+            "description": "Ở màn hình đăng nhập, chọn Quên mật khẩu.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/1.1.png"
+          },
+          {
+            "stepNumber": 2,
+            "title": "Nhập thông tin đăng ký",
+            "description": "Nhập tên đăng nhập và số điện thoại đăng ký sau đó bấm “Tiếp tục”.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/1.2.png"
+          },
+          {
+            "stepNumber": 3,
+            "title": "Xác nhận mã OTP",
+            "description": "Nhập mã OTP được gửi về tin nhắn SMS, sau đó bấm Tiếp tục.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/1.3.png"
+          },
+          {
+            "stepNumber": 4,
+            "title": "Xác thực khuôn mặt & nhận mật khẩu mới",
+            "description": "Xác thực khuôn mặt theo yêu cầu. Sau khi hoàn thành Ipay sẽ gửi mật khẩu mới về tin nhắn (SMS). Bấm đăng nhập Ipay để tiếp tục.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/1.4.png"
+          },
+          {
+            "stepNumber": 5,
+            "title": "Đổi sang mật khẩu mới của bạn",
+            "description": "Nhập mật khẩu theo yêu cầu — Mật khẩu hiện tại: Nhập theo mật khẩu được gửi về tin nhắn (SMS). Mật khẩu mới: Là mật khẩu mà khách hàng cần đổi. Bấm Tiếp tục.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/1.5.png"
+          },
+          {
+            "stepNumber": 6,
+            "title": "Hoàn tất đổi mật khẩu",
+            "description": "Thực hiện quét khuôn mặt để xác nhận đổi mật khẩu thành công.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/1.6.png"
+          }
+        ]
+      },
+      {
+        "id": "close-card",
+        "title": "Hướng dẫn đóng thẻ",
+        "summary": "6 bước thao tác đóng thẻ trực tiếp trên ứng dụng VietinBank iPay.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=acdT3KxET40",
+        "youtubeLabel": "Xem video hướng dẫn trên YouTube",
+        "steps": [
+          {
+            "stepNumber": 1,
+            "title": "Đăng nhập ứng dụng",
+            "description": "Đăng nhập vào App VietinBank Ipay.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/2.1.png"
+          },
+          {
+            "stepNumber": 2,
+            "title": "Truy cập danh sách thẻ",
+            "description": "Vào mục danh sách thẻ.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/2.2.png"
+          },
+          {
+            "stepNumber": 3,
+            "title": "Chọn thẻ cần đóng",
+            "description": "Xem đúng thẻ cần đóng, bấm vào phần xem thêm.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/2.3.png"
+          },
+          {
+            "stepNumber": 4,
+            "title": "Thực hiện lệnh đóng thẻ",
+            "description": "Chọn đóng thẻ.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/2.4.png"
+          },
+          {
+            "stepNumber": 5,
+            "title": "Nhập mã OTP",
+            "description": "Nhập mã OTP.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/2.5.png"
+          },
+          {
+            "stepNumber": 6,
+            "title": "Xác nhận hoàn tất",
+            "description": "Xác nhận OTP.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/2.6.png"
+          }
+        ]
+      },
+      {
+        "id": "cccd-chip",
+        "title": "Xác thực CCCD gắn chip",
+        "summary": "Hướng dẫn đọc chip NFC căn cước công dân chuẩn xác trên điện thoại.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9yYn3SbMT9A",
+        "youtubeLabel": "Xem video hướng dẫn trên YouTube",
+        "steps": [
+          {
+            "stepNumber": 1,
+            "title": "Chuẩn bị thẻ CCCD gắn chip và bật NFC",
+            "description": "Đảm bảo sử dụng CCCD gắn chip còn nguyên vẹn, tháo ốp lưng dày nếu cần và bật kết nối NFC trong phần cài đặt điện thoại (với Android).",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.5.png"
+          },
+          {
+            "stepNumber": 2,
+            "title": "Đặt mặt trước CCCD chạm vùng NFC",
+            "description": "Đặt mặt trước thẻ CCCD gắn chip áp sát vào mặt sau điện thoại (thường ở phần nửa trên gần cụm camera với iPhone hoặc chính giữa lưng máy với Android).",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.7.png"
+          },
+          {
+            "stepNumber": 3,
+            "title": "Giữ cố định chờ hệ thống đọc chip",
+            "description": "Giữ yên thẻ và điện thoại từ 3–5 giây đến khi thanh tiến trình đọc dữ liệu hoàn tất 100%, không dịch chuyển thẻ giữa chừng.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.7.png"
+          },
+          {
+            "stepNumber": 4,
+            "title": "Kiểm tra thông tin & bấm Tiếp tục",
+            "description": "Đối chiếu lại thông tin cá nhân hiển thị từ chip CCCD và bấm “Tiếp tục” để hoàn tất xác thực.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.8.png"
+          }
+        ]
+      },
+      {
+        "id": "biometrics",
+        "title": "Hướng dẫn cập nhật sinh trắc học",
+        "summary": "8 bước chụp CCCD, quét khuôn mặt và đọc NFC cập nhật sinh trắc học theo quy định.",
+        "youtubeUrl": "https://www.youtube.com/watch?v=9yYn3SbMT9A",
+        "youtubeLabel": "Xem video hướng dẫn trên YouTube",
+        "steps": [
+          {
+            "stepNumber": 1,
+            "title": "Đăng nhập VietinBank Ipay",
+            "description": "Đăng nhập VietinBank Ipay.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.1.png"
+          },
+          {
+            "stepNumber": 2,
+            "title": "Bắt đầu quy trình chụp",
+            "description": "Click vào “Bắt đầu chụp”.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.2.png"
+          },
+          {
+            "stepNumber": 3,
+            "title": "Chụp mặt trước CCCD",
+            "description": "Chụp mặt trước căn cước công dân.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.3.png"
+          },
+          {
+            "stepNumber": 4,
+            "title": "Chụp mặt sau CCCD",
+            "description": "Chụp mặt sau căn cước công dân.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.4.png"
+          },
+          {
+            "stepNumber": 5,
+            "title": "Đọc hướng dẫn NFC",
+            "description": "Click vào nút “Đã hiểu”.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.5.png"
+          },
+          {
+            "stepNumber": 6,
+            "title": "Quét khuôn mặt",
+            "description": "Đưa gương mặt vào khung hình.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.6.png"
+          },
+          {
+            "stepNumber": 7,
+            "title": "Đọc chip CCCD qua NFC",
+            "description": "Đặt mặt trước CCCD ngay mặt sau điện thoại để đọc NFC.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.7.png"
+          },
+          {
+            "stepNumber": 8,
+            "title": "Hoàn tất cập nhật",
+            "description": "Bấm tiếp tục.",
+            "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/3.8.png"
+          }
+        ]
+      }
+    ]
+  },
+  "ipay": {
+    "title": "Tải App VietinBank iPay",
+    "subtitle": "Ngân hàng số toàn diện của VietinBank — Giao dịch 24/7 nhanh chóng, bảo mật sinh trắc học và miễn phí chuyển khoản.",
+    "iosUrl": "https://apps.apple.com/vn/app/vietinbank-ipay/id689963454?l=vi",
+    "androidUrl": "https://play.google.com/store/apps/details?id=com.vietinbank.ipay",
+    "iosLabel": "Tải trên iPhone (App Store)",
+    "androidLabel": "Tải trên Android (Google Play)",
+    "copyLinkLabel": "Sao chép liên kết",
+    "copiedLabel": "Đã sao chép liên kết",
+    "highlights": [
+      {
+        "title": "Chuyển tiền & Thanh toán QR 24/7",
+        "detail": "Chuyển khoản nhanh Napas 24/7, quét mã VietQR thanh toán hóa đơn điện, nước, viễn thông miễn phí."
+      },
+      {
+        "title": "Gửi tiết kiệm trực tuyến lãi suất ưu đãi",
+        "detail": "Mở và tất toán sổ tiết kiệm online ngay trên điện thoại với kỳ hạn linh hoạt."
+      },
+      {
+        "title": "Quản lý thẻ & Sinh trắc học an toàn",
+        "detail": "Mở/khóa thẻ chủ động, cập nhật CCCD gắn chip và xác thực khuôn mặt chuẩn ngân hàng."
+      }
+    ]
+  },
+  "game": {
+    "title": "Chờ vui – Chơi hay – Nhận quà liền tay",
+    "subtitle": "Vượt qua 20 thử thách để nhận voucher 2 lít xăng",
+    "winScore": 20,
+    "voucherText": "Voucher 2 lít xăng",
+    "brandName": "VietinBank",
+    "startButton": "Bắt đầu chơi",
+    "controlHint": "Chạm màn hình hoặc nhấn Space để bay",
+    "loseTitle": "Rất tiếc, bạn đã vượt qua",
+    "loseSubtitle": "Chỉ còn một chút nữa thôi, hãy thử lại nhé!",
+    "retryButton": "Chơi lại",
+    "homeButton": "Về màn hình chính",
+    "winTitle": "Chúc mừng!",
+    "winInstruction": "Vui lòng chụp màn hình hoặc đưa mã này cho nhân viên để nhận quà.",
+    "copyCodeButton": "Sao chép mã",
+    "copiedCodeButton": "Đã sao chép mã",
+    "latestVoucherLabel": "Mã gần nhất",
+    "highScoreLabel": "Điểm cao nhất",
+    "encouragements": {
+      "under5": "Khởi động nhẹ nhàng!",
+      "from5to9": "Tốt lắm, tiếp tục nào!",
+      "from10to14": "Một nửa chặng đường rồi!",
+      "from15to19": "Sắp nhận quà rồi!",
+      "at20": "Xuất sắc!"
+    }
+  },
+  "deposit": {
+    "title": "Công cụ tính lãi suất tiền gửi",
+    "subtitle": "Áp dụng cho sản phẩm tiền gửi thông thường trả lãi sau tại quầy giao dịch VietinBank.",
+    "leftHeader": "Tiền gửi dự tính",
+    "rightHeader": "Tiền lãi dự tính",
+    "amountLabel": "Tổng tiền gửi",
+    "termLabel": "Kỳ hạn (Tháng)",
+    "termPlaceholder": "Chọn kỳ hạn",
+    "rateLabel": "Lãi suất",
+    "interestResultLabel": "Số tiền lãi",
+    "totalResultLabel": "Tổng tiền",
+    "minDepositAmount": 1000000,
+    "maxRate": 20,
+    "errors": {
+      "invalidAmount": "Vui lòng nhập số tiền gửi hợp lệ.",
+      "belowMinimum": "Số tiền gửi tối thiểu gợi ý là 1.000.000 VND. Vui lòng nhập số tiền gửi hợp lệ.",
+      "missingTerm": "Vui lòng chọn kỳ hạn gửi.",
+      "invalidRate": "Vui lòng nhập lãi suất hợp lệ.",
+      "exceedMaxRate": "Lãi suất vượt quá mức trần cấu hình (20%/năm). Vui lòng nhập lãi suất hợp lệ."
+    },
+    "quickAmounts": [50000000, 100000000, 300000000, 500000000, 1000000000],
+    "terms": [
+      { "months": 1, "label": "1 tháng", "suggestedRate": 2.0 },
+      { "months": 2, "label": "2 tháng", "suggestedRate": 2.0 },
+      { "months": 3, "label": "3 tháng", "suggestedRate": 2.3 },
+      { "months": 6, "label": "6 tháng", "suggestedRate": 3.3 },
+      { "months": 9, "label": "9 tháng", "suggestedRate": 3.3 },
+      { "months": 12, "label": "12 tháng", "suggestedRate": 4.7 },
+      { "months": 18, "label": "18 tháng", "suggestedRate": 4.7 },
+      { "months": 24, "label": "24 tháng", "suggestedRate": 4.8 },
+      { "months": 36, "label": "36 tháng", "suggestedRate": 4.8 }
+    ],
+    "tutorialTitle": "Video hướng dẫn gửi tiết kiệm trực quan",
+    "tutorialLabel": "Xem video hướng dẫn gửi tiết kiệm trên TikTok",
+    "tutorialUrl": "https://www.tiktok.com/@nguyentrangtkneu/video/7202579533806062875?is_from_webapp=1&sender_device=pc&web_id=7603681770291086866"
+  },
+  "loan": {
+    "title": "Bảng Tính Lãi Suất & Lịch Trả Nợ Vay",
+    "subtitle": "Phương thức trả gốc đều, lãi tính trên dư nợ giảm dần — minh bạch từng kỳ trả nợ.",
+    "amountLabel": "Số tiền vay",
+    "durationLabel": "Thời gian vay",
+    "rateLabel": "Lãi suất",
+    "cycleLabel": "Chu kỳ trả nợ",
+    "disbursementDateLabel": "Ngày giải ngân",
+    "repaymentDayLabel": "Ngày trả nợ định kỳ trong tháng",
+    "roundingLabel": "Quy tắc làm tròn số",
+    "viewDetailLabel": "Xem chi tiết",
+    "modalTitle": "Bảng tính lịch trả nợ với dư nợ giảm dần",
+    "cycles": [
+      { "id": "monthly", "label": "Hằng tháng (Lãi suất năm / 12)", "monthsPerPeriod": 1, "divisor": 12 },
+      { "id": "quarterly", "label": "Hằng quý (Lãi suất năm / 4)", "monthsPerPeriod": 3, "divisor": 4 },
+      { "id": "semiannual", "label": "6 tháng (Lãi suất năm / 2)", "monthsPerPeriod": 6, "divisor": 2 },
+      { "id": "annual", "label": "Hằng năm (Lãi suất năm)", "monthsPerPeriod": 12, "divisor": 1 }
+    ],
+    "roundingOptions": [
+      { "id": "unit", "label": "Làm tròn đến đơn vị đồng (1 đ)" },
+      { "id": "thousand", "label": "Làm tròn đến 1.000 đồng" }
+    ],
+    "principles": [
+      "Gốc trả mỗi kỳ = Số tiền vay / Tổng số kỳ trả nợ.",
+      "Lãi kỳ hiện tại = Dư nợ đầu kỳ × Lãi suất kỳ.",
+      "Tổng tiền trả kỳ = Gốc kỳ + Lãi kỳ.",
+      "Sai lệch do làm tròn số được tự động điều chỉnh vào kỳ trả nợ cuối cùng."
+    ]
+  },
+  "products": {
+    "title": "Sản phẩm dịch vụ nổi bật",
+    "subtitle": "Khám phá các sản phẩm, ưu đãi và tiện ích VietinBank đang được giới thiệu tại chi nhánh.",
+    "interestedButton": "Tôi quan tâm",
+    "modalTitle": "Đã ghi nhận thông tin quan tâm",
+    "modalBody": "Cảm ơn Quý khách đã quan tâm đến sản phẩm/dịch vụ này. Quý khách vui lòng liên hệ cán bộ VietinBank tại quầy để được tư vấn chi tiết.",
+    "modalAdvisorLine": "Hoặc liên hệ Chuyên viên tư vấn Trần Hoàng Trung – 0973.874.232.",
+    "emptyCategoryMessage": "Các chương trình ưu đãi đang triển khai tại chi nhánh đang được cập nhật. Quý khách vui lòng liên hệ cán bộ VietinBank tại quầy hoặc Chuyên viên tư vấn Trần Hoàng Trung (0973.874.232) để nhận thông tin ưu đãi mới nhất.",
+    "categories": [
+      { "id": "all", "label": "Tất cả" },
+      { "id": "personal", "label": "Cá nhân" },
+      { "id": "household", "label": "Hộ kinh doanh" },
+      { "id": "enterprise", "label": "Doanh nghiệp" },
+      { "id": "promotions", "label": "Ưu đãi" },
+      { "id": "collateral", "label": "Tài sản bảo đảm" }
+    ],
+    "items": [
+      {
+        "id": "prod-household-account",
+        "categoryId": "household",
+        "categoryLabel": "Dành cho hộ kinh doanh",
+        "title": "Mở tài khoản hộ kinh doanh",
+        "description": "Giải pháp tài khoản chuyên biệt giúp quản lý dòng tiền bán hàng, đối soát QR và giao dịch thuận tiện cho hộ kinh doanh.",
+        "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/M%E1%BB%9F%20t%C3%A0i%20kho%E1%BA%A3n%20h%E1%BB%99%20kinh%20doanh.png"
+      },
+      {
+        "id": "prod-tap-pos",
+        "categoryId": "personal",
+        "categoryLabel": "Dành cho khách hàng cá nhân",
+        "title": "Chạm POS rút tiền",
+        "description": "Trải nghiệm chạm thẻ hoặc thiết bị thông minh qua POS nhanh chóng, an toàn và tiện lợi tại điểm giao dịch.",
+        "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/Ch%E1%BA%A1m%20POS%20r%C3%BAt%20ti%E1%BB%81n.png"
+      },
+      {
+        "id": "prod-corp-collection",
+        "categoryId": "enterprise",
+        "categoryLabel": "Dành cho khách hàng doanh nghiệp",
+        "title": "Sản phẩm thu hộ KHDN",
+        "description": "Dịch vụ thu hộ tập trung dành cho khách hàng doanh nghiệp, tự động gạch nợ và quản trị dòng tiền theo thời gian thực.",
+        "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/Thu%20h%E1%BB%99%20KHDN.png"
+      },
+      {
+        "id": "prod-collateral-auction",
+        "categoryId": "collateral",
+        "categoryLabel": "Thông tin bán đấu giá tài sản bảo đảm",
+        "title": "Bán đấu giá tài sản bảo đảm",
+        "description": "Thông tin minh bạch về tài sản bảo đảm đang được giới thiệu bán đấu giá công khai tại VietinBank Chi nhánh Thái Nguyên.",
+        "imageUrl": "https://raw.githubusercontent.com/giadinhbanker/anh-super-app-bac-phu-tho/main/T%C3%A0i%20s%E1%BA%A3n%20b%E1%BA%A3o%20%C4%91%E1%BA%A3m%201.jpg"
+      }
+    ]
+  },
+  "branches": {
+    "title": "Điểm giao dịch VietinBank Chi nhánh Thái Nguyên",
+    "subtitle": "Tra cứu địa chỉ trụ sở, các phòng giao dịch trực thuộc, chỉ đường Google Maps và hotline hỗ trợ trực tiếp.",
+    "searchPlaceholder": "Tìm theo tên phòng giao dịch hoặc địa chỉ, phường/xã...",
+    "mapsButtonLabel": "Chỉ đường Google Maps",
+    "hotlineLabel": "Gọi hotline tư vấn",
+    "hoursLabel": "Thời gian giao dịch",
+    "locations": [
+      {
+        "id": "tn-hq",
+        "stt": 1,
+        "branchName": "Thái Nguyên",
+        "name": "Trụ sở VietinBank Chi nhánh Thái Nguyên",
+        "address": "Số 62 đường Hoàng Văn Thụ, phường Phan Đình Phùng, tỉnh Thái Nguyên",
+        "imageUrl": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Anh-CN/Thai-Nguyen/Hoi-So.jfif",
+        "mapsUrl": "https://maps.app.goo.gl/Gj6378xfKBDEVYHH9",
+        "isHeadquarters": true
+      },
+      {
+        "id": "tn-lnq",
+        "stt": 2,
+        "branchName": "Thái Nguyên",
+        "name": "Phòng giao dịch Lương Ngọc Quyến",
+        "address": "Số 411 đường Lương Ngọc Quyến, phường Phan Đình Phùng, tỉnh Thái Nguyên",
+        "imageUrl": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Anh-CN/Thai-Nguyen/Luong-Ngoc-Quyen.jpg",
+        "mapsUrl": "https://maps.app.goo.gl/7tbCyGaPtu5bbAre8"
+      },
+      {
+        "id": "tn-chothai",
+        "stt": 3,
+        "branchName": "Thái Nguyên",
+        "name": "Phòng giao dịch Chợ Thái",
+        "address": "Tổ 104, phường Phan Đình Phùng, tỉnh Thái Nguyên",
+        "imageUrl": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Anh-CN/Thai-Nguyen/Cho-Thai.jpg",
+        "mapsUrl": "https://maps.app.goo.gl/Zx9iM9yLXKYc5pxz7"
+      },
+      {
+        "id": "tn-dan",
+        "stt": 4,
+        "branchName": "Thái Nguyên",
+        "name": "Phòng giao dịch Đán",
+        "address": "Số 522 đường Quang Trung, phường Quyết Thắng, tỉnh Thái Nguyên",
+        "imageUrl": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Anh-CN/Thai-Nguyen/Dan.jpg",
+        "mapsUrl": "https://maps.app.goo.gl/Hq76tPtpuHaWiwB78"
+      },
+      {
+        "id": "tn-daiphuc",
+        "stt": 5,
+        "branchName": "Thái Nguyên",
+        "name": "Phòng giao dịch Đại Phúc",
+        "address": "Xóm Đình, xã Đại Phúc, tỉnh Thái Nguyên",
+        "imageUrl": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Anh-CN/Thai-Nguyen/Dai-Tu.jpg",
+        "mapsUrl": "https://maps.app.goo.gl/D5kQ4pSbbfBFE7eFA"
+      },
+      {
+        "id": "tn-nuivoi",
+        "stt": 6,
+        "branchName": "Thái Nguyên",
+        "name": "Phòng giao dịch Núi Voi",
+        "address": "Tổ 7, phường Linh Sơn, tỉnh Thái Nguyên",
+        "imageUrl": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Anh-CN/Thai-Nguyen/Nui-Voi.jpg",
+        "mapsUrl": "https://maps.app.goo.gl/6w1W9rENPBqtjsQA6"
+      },
+      {
+        "id": "tn-tanlong",
+        "stt": 7,
+        "branchName": "Thái Nguyên",
+        "name": "Phòng giao dịch Tân Long",
+        "address": "Số 174 đường Dương Tự Minh, phường Quan Triều, tỉnh Thái Nguyên",
+        "imageUrl": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Anh-CN/Thai-Nguyen/Tan-Long.jpg",
+        "mapsUrl": "https://maps.app.goo.gl/eu8BoX5SpoknYDhGA"
+      },
+      {
+        "id": "tn-tanlap",
+        "stt": 8,
+        "branchName": "Thái Nguyên",
+        "name": "Phòng giao dịch Tân Lập",
+        "address": "Số 268/270 đường 3/2, phường Tích Lương, tỉnh Thái Nguyên",
+        "imageUrl": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Anh-CN/Thai-Nguyen/Tan-Lap.jpg",
+        "mapsUrl": "https://maps.app.goo.gl/Lq6LCos1R9cEuNYCA"
+      },
+      {
+        "id": "tn-quantrieu",
+        "stt": 9,
+        "branchName": "Thái Nguyên",
+        "name": "Phòng giao dịch Quán Triều",
+        "address": "Số 547B đường Dương Tự Minh, phường Quan Triều, tỉnh Thái Nguyên",
+        "imageUrl": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Anh-CN/Thai-Nguyen/Quan-Trieu.jpg",
+        "mapsUrl": "https://maps.app.goo.gl/zNFtSrMZKRmxs1GV9"
+      },
+      {
+        "id": "tn-phuluong",
+        "stt": 10,
+        "branchName": "Thái Nguyên",
+        "name": "Phòng giao dịch Phú Lương",
+        "address": "Số 465, xóm Thái An, xã Phú Lương, tỉnh Thái Nguyên",
+        "imageUrl": "https://pub-8db548912e6649bbabeb3b571024571e.r2.dev/Anh-CN/Thai-Nguyen/Phu-Luong.jpg",
+        "mapsUrl": "https://maps.app.goo.gl/TEubz86SFMJNiPXQ7"
+      }
+    ]
+  }
+}

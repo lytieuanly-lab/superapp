@@ -1,0 +1,6 @@
+{
+  "name": "VietinBank Thái Nguyên - Quầy Giao Dịch Số",
+  "description": "Ứng dụng tương tác khách hàng tại quầy giao dịch VietinBank Chi nhánh Thái Nguyên: giải đáp thắc mắc, tải VietinBank iPay, mini game nhận quà, tính lãi tiền gửi, lịch trả nợ khoản vay, sản phẩm nổi bật và điểm giao dịch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
